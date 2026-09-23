@@ -38,8 +38,20 @@ Brief description of your role and achievements...
 ---
 <div align=center>
 
-[![HanJaeJoon's GitHub stats](https://github-readme-stats-lilac-sigma.vercel.app/api?username=HanJaeJoon&show_icons=true&hide_title=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-  
-[![HanJaeJoon's wakatime stats](https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10)](https://wakatime.com/@HanJaeJoon)
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lilac-sigma.vercel.app/api?username=HanJaeJoon&show_icons=true&hide_title=true&count_private=true&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-lilac-sigma.vercel.app/api?username=HanJaeJoon&show_icons=true&hide_title=true&count_private=true&theme=default" />
+    <img alt="HanJaeJoon's GitHub stats" src="https://github-readme-stats-lilac-sigma.vercel.app/api?username=HanJaeJoon&show_icons=true&hide_title=true&count_private=true" />
+  </picture>
+</a>
+
+<a href="https://wakatime.com/@HanJaeJoon">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10&theme=default" />
+    <img alt="HanJaeJoon's wakatime stats" src="https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10" />
+  </picture>
+</a>
 
 </div>
