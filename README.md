@@ -1,42 +1,16 @@
-<!--
-## 🚀 About Me
-I'm a professional .NET developer with [X years] of experience in building robust, scalable applications. I have a keen interest in software architecture and I am passionate about writing clean, efficient, and testable code.
+### Hi, I'm Jaejoon Han
 
-## 🛠️ Technical Skills
-- .NET Core & .NET Framework
-- C# and F#
-- Entity Framework & Dapper
-- ASP.NET Core (MVC, Web API)
-- Azure & AWS Cloud Services
-- Docker & Kubernetes
-- CI/CD (Jenkins, TeamCity, Azure DevOps)
-- Unit Testing (NUnit, xUnit, MSTest)
-- Frontend Technologies (HTML, CSS, JavaScript, React, Angular)
+Backend engineer in Seoul, since 2017.
 
-## 🎖️ Certifications
-- Microsoft Certified: Azure Developer Associate
-- Microsoft Certified: Azure Solutions Architect Expert
+I build multi-tenant B2B SaaS and real-time monitoring systems, from API and data pipeline to deployment.
 
-## 💼 Work Experience
-**Senior .NET Developer** - [Company Name] (Dates)
-Brief description of your role and achievements...
+**Stack**: NestJS, .NET, PostgreSQL, MSSQL, RabbitMQ, Docker, AWS, Azure
 
-**.NET Developer** - [Company Name] (Dates)
-Brief description of your role and achievements...
+### Talks
 
-## 🎓 Education
-- [Your Degree] - [Your University] (Year)
+- .NET Conf 2023 x Seoul: Migrating a .NET Framework SaaS to .NET 6 ([slides, Korean](https://github.com/dotnetdev-kr/dotNETConf-Presentation/blob/main/2023/dotNETConf/Breakout-06-dotnetconf2023_%ED%81%AC%EB%A0%88%EB%B9%84%EC%8A%A4%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4_%ED%95%9C%EC%9E%AC%EC%A4%80.pdf))
 
-## 📫 How to reach me
-- Email: [Your Email]
-- LinkedIn: [Your LinkedIn Profile URL]
-- Twitter: [Your Twitter Handle]
--->
-
-[pepper🐈](https://opensea.io/assets/ethereum/0x495f947276749ce646f68ac8c248420045cb7b5e/77184660478739079778493429399302246505128367961362043519940866227097535774721/)
-
----
-<div align=center>
+### Stats
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <picture>
@@ -50,8 +24,12 @@ Brief description of your role and achievements...
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10&theme=github_dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10&theme=default" />
-    <img alt="HanJaeJoon's wakatime stats" src="https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10" />
+    <img alt="WakaTime coding time by language" src="https://github-readme-stats-lilac-sigma.vercel.app/api/wakatime?username=HanJaeJoon&hide_title=true&layout=compact&langs_count=10" />
   </picture>
 </a>
 
-</div>
+![Tokscale tokens](https://tokscale.ai/api/badge/HanJaeJoon/svg?compact=1) ![Tokscale rank](https://tokscale.ai/api/badge/HanJaeJoon/svg?metric=rank)
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/jaejoonhan)
